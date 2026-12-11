@@ -1,0 +1,5 @@
+citra,kondisi,ORB_titik,ORB_dimensi,ORB_ms,SIFT_titik,SIFT_dimensi,SIFT_ms,ORB_letak,SIFT_letak
+teh_041 mentah,berat,361,32,13.84,220,128,98.04,"{'nampan': 0.07, 'daun sehat': 0.11, 'sekitar bercak': 0.82}","{'nampan': 0.34, 'daun sehat': 0.37, 'sekitar bercak': 0.29}"
+teh_041 praproses,berat,301,32,7.27,81,128,81.07,"{'nampan': 0.02, 'daun sehat': 0.09, 'sekitar bercak': 0.89}","{'nampan': 0.22, 'daun sehat': 0.22, 'sekitar bercak': 0.56}"
+teh_001 mentah,sehat,159,32,7.36,275,128,97.43,"{'nampan': 0.35, 'daun sehat': 0.65, 'sekitar bercak': 0.0}","{'nampan': 0.4, 'daun sehat': 0.6, 'sekitar bercak': 0.0}"
+teh_001 praproses,sehat,32,32,6.15,117,128,86.18,"{'nampan': 0.19, 'daun sehat': 0.81, 'sekitar bercak': 0.0}","{'nampan': 0.44, 'daun sehat': 0.56, 'sekitar bercak': 0.0}"
