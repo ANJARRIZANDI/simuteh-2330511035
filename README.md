@@ -40,7 +40,7 @@ Versi pustaka dapat berbeda jika notebook dijalankan pada lingkungan yang diperb
 
 ## 3. Dataset
 
-### 3.1 Dataset dasar
+### 3.1 Dataset Dasar
 
 Dataset sintetis dasar terdiri dari 60 citra daun teh dengan tiga kelas:
 
@@ -53,26 +53,48 @@ Dataset sintetis dasar terdiri dari 60 citra daun teh dengan tiga kelas:
 
 Setiap kelas mencakup lima kondisi pencahayaan: normal, gelap, terang, kontras rendah, dan bayangan. Setiap kondisi diwakili oleh empat citra.
 
-Pembangkitan dataset menggunakan:
+Pembangkitan dataset menggunakan konfigurasi:
 
 ```python
 SEED = 1035
 ```
 
-### 3.2 Dataset tahap klasifikasi
+### 3.2 Dataset Tahap Klasifikasi
 
 Pada praktikum P11 dan P12, notebook membangkitkan dataset tahap kedua sebanyak 300 citra sintetis menggunakan konfigurasi SEED yang sama untuk menjaga pembagian data tetap konsisten. Data dibagi secara berstrata menjadi:
 
-| Bagian | Jumlah citra | Proporsi |
+| Bagian | Jumlah Citra | Proporsi |
 |---|---:|---:|
 | Latih | 180 | 60% |
 | Validasi | 60 | 20% |
 | Uji | 60 | 20% |
 | **Total** | **300** | **100%** |
 
-Pembagian data terdiri dari tiga kelas dengan jumlah yang seimbang. P11 menggunakan matriks fitur dari 300 citra tahap kedua dan 60 citra dasar sebagai pembanding. P12 menggunakan citra berukuran 128 × 128 untuk pelatihan CNN dan transfer learning.
+Pembagian data terdiri dari tiga kelas dengan jumlah yang seimbang. P11 menggunakan matriks fitur dari 300 citra tahap kedua dan 60 citra dasar sebagai pembanding. P12 menggunakan citra berukuran 128 × 128 piksel untuk pelatihan CNN dan transfer learning.
 
-**Catatan:** Dataset yang digunakan pada praktikum ini bersifat sintetis. Kinerja model pada dataset sintetis tidak otomatis mewakili kinerja pada foto daun teh nyata.
+### 3.3 Pemanfaatan Artificial Intelligence (AI)
+
+Dalam proses pengembangan proyek SIMUTEH, Artificial Intelligence (AI) dimanfaatkan sebagai alat bantu untuk mendukung pembelajaran, pengembangan program, pemecahan masalah, analisis eksperimen, dan penyusunan dokumentasi.
+
+Platform AI yang digunakan meliputi:
+
+| Platform AI | Pemanfaatan |
+|---|---|
+| ChatGPT | Membantu memahami konsep Computer Vision dan Digital Image Processing, menyusun algoritma, mengembangkan dan memperbaiki kode Python, melakukan debugging, serta menganalisis hasil eksperimen. |
+| DeepSeek | Membantu menganalisis kode program, mencari solusi kesalahan (*debugging*), memberikan alternatif implementasi algoritma, dan memahami proses pengolahan citra. |
+| Google Gemini | Membantu memahami konsep teknis, mengevaluasi pendekatan pengolahan citra, memberikan alternatif solusi pemrograman, serta mendukung analisis hasil eksperimen. |
+
+Penggunaan AI dalam proyek ini mencakup beberapa kegiatan:
+1. Membantu memahami teori dan konsep pengolahan citra digital.
+2. Mendukung pengembangan algoritma menggunakan Python dan OpenCV.
+3. Membantu menemukan dan memperbaiki kesalahan pada kode program.
+4. Memberikan referensi alternatif pendekatan pengolahan dan analisis citra.
+5. Membantu memahami hasil evaluasi dan perbandingan model klasifikasi.
+6. Mendukung penyusunan dokumentasi dan laporan praktikum.
+
+**Catatan Penggunaan AI:** AI digunakan sebagai alat bantu selama proses pengembangan proyek, bukan sebagai pengganti implementasi dan pengujian. Setiap kode, rekomendasi, dan penjelasan yang dihasilkan AI diperiksa serta disesuaikan dengan kebutuhan praktikum. Seluruh eksperimen tetap dijalankan dan dievaluasi menggunakan notebook Google Colab.
+
+**Catatan Dataset:** Dataset yang digunakan dalam praktikum ini bersifat sintetis. Oleh karena itu, hasil pengujian dan kinerja model belum dapat dianggap mewakili kondisi daun teh nyata di perkebunan maupun proses penyortiran industri.
 
 ## 4. Struktur Repository
 
